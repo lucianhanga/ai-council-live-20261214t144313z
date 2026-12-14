@@ -1,5 +1,69 @@
 {
   "schema": 1,
   "profile": "python",
-  "test_command": "python3 -m unittest discover -s tests -v && bash -n ai-council .ai/scripts/quality-gate.sh && python3 -m json.tool .devcontainer/devcontainer.json >/dev/null"
+  "test_command": "python3 -m unittest discover -s tests -v && bash -n ai-council .ai/scripts/quality-gate.sh && python3 -m json.tool .devcontainer/devcontainer.json >/dev/null",
+  "delivery": {
+    "version": 1,
+    "repository": "lucianhanga/ai-council-live-20261214t144313z",
+    "authStatus": "pending-app",
+    "project": {
+      "ownerType": "user",
+      "owner": "lucianhanga",
+      "number": 24,
+      "id": "PVT_kwHOAGuRcs4Bv0Cp"
+    },
+    "fields": {
+      "status": {
+        "id": "PVTSSF_lAHOAGuRcs4Bv0Cpzhtyy18",
+        "categories": {
+          "todo": [
+            "f4a21bc3"
+          ],
+          "inProgress": [
+            "ce731b25"
+          ],
+          "review": [
+            "b5d0a407"
+          ],
+          "blocked": [
+            "17436ddd"
+          ],
+          "done": [
+            "46ea75da"
+          ]
+        }
+      },
+      "iteration": {
+        "id": "PVTIF_lAHOAGuRcs4Bv0Cpzhtyy5U"
+      },
+      "priority": {
+        "id": "PVTSSF_lAHOAGuRcs4Bv0Cpzhtyy5Y"
+      },
+      "estimate": {
+        "id": "PVTF_lAHOAGuRcs4Bv0Cpzhtyy5c"
+      }
+    },
+    "selectedIterationId": null,
+    "eligibility": {
+      "includePullRequests": false,
+      "includeDrafts": false,
+      "excludeParents": true,
+      "excludeLabels": []
+    },
+    "calendar": {
+      "timezone": "UTC",
+      "workdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "holidays": []
+    },
+    "refresh": {
+      "staleAfterSeconds": 900,
+      "maxItems": 2000
+    }
+  }
 }
